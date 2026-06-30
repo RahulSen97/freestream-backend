@@ -35,7 +35,7 @@ YDL_OPTS_BASE = {
     }
 }
  
-@app.get("/")
+@app.api_route("/", methods=["GET", "HEAD"])
 def health():
     return {"status": "ok", "service": "FreeStream Backend"}
  
